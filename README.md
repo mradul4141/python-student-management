@@ -1,4 +1,3 @@
-[Uploading README.md…]()
 # Student Management System (Python CLI)
 
 A simple command-line CRUD app built with pure Python and JSON persistence.
